@@ -43,18 +43,18 @@ Markers are refreshed by `scripts/update-metadata.sh` (GitHub API). Run `./scrip
 | [🛡️ Hardening & Security](#hardening-security) | 7 | SSH, firewall, fail2ban, baseline hardening |
 | [🌐 Network & Proxy](#network-proxy) | 14 | Reverse proxy, SSL, tunneling, DNS |
 | [📦 Deployment](#deployment) | 10 | Docker Compose recipes and app suites |
-| [📊 Monitoring](#monitoring) | 6 | Uptime, metrics, logs, alerting |
+| [📊 Monitoring](#monitoring) | 7 | Uptime, metrics, logs, alerting |
 | [💾 Backup & Recovery](#backup-recovery) | 7 | Encrypted backup, restore drills, 3-2-1 |
 | [🤖 AI Self-Hosting](#ai-self-hosting) | 6 | Ollama, Open WebUI, RAG, LiteLLM |
 | [🔍 Audit & Compliance](#audit-compliance) | 5 | CIS benchmark, Lynis, drift detection |
 | [🗃️ Archived / Historical](#archived-historical) | 1 | Historical tools no longer actively maintained |
 | [🧩 0x10debug Ecosystem](#0x10debug-ecosystem) | 8 | Our integrated tool suite |
 
-**Total: 69 tools** across 9 active categories (+1 archived).
+**Total: 70 tools** across 9 active categories (+1 archived).
 
 ### Activity Breakdown
 
-- 🟢 **Active**: 65
+- 🟢 **Active**: 66
 - 🟡 **Maintained**: 3
 - 🔴 **Stagnant**: 0
 - ⚫ **Archived**: 1
@@ -191,6 +191,7 @@ Tools to know if your services are up and your server is healthy.
 - 🟢 [monitor-stack](https://github.com/0x10debug/monitor-stack) - Lightweight monitoring stack: uptime, server metrics, Docker stats, and security alerts in one deploy. `Shell`
 - 🟢 [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Fancy self-hosted uptime monitor with 90+ notification channels and status pages. `JavaScript`
 - 🟢 [Beszel](https://github.com/henrygd/beszel) - Lightweight server monitoring with historical data, Docker stats, and alerts. `Go`
+- 🟢 [Upwatchly Metrics Agent](https://github.com/upWatchly/metrics-agent) - Send Linux or Windows host metrics to an Upwatchly account over an outbound connection. `Go`
 - 🟢 [Netdata](https://github.com/netdata/netdata) - Real-time infrastructure monitoring with per-second metrics and ML anomaly detection. `C`
 - 🟢 [Grafana](https://github.com/grafana/grafana) + [Prometheus](https://github.com/prometheus/prometheus) - Professional metrics and dashboards. Powerful but resource-heavy. `Go`
 - 🟢 [Nezha](https://github.com/nezhahq/nezha) - Multi-server monitoring panel popular in the Chinese VPS community. `Go`

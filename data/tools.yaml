@@ -524,6 +524,15 @@ tools:
       en: "Lightweight server monitoring with historical data, Docker stats, and alerts."
       zh: "Lightweight server monitoring with historical data, Docker stats, and alerts."
 
+  - name: Upwatchly Metrics Agent
+    url: https://github.com/upWatchly/metrics-agent
+    category: monitoring
+    language: Go
+    activity_status: active
+    description:
+      en: "Send Linux or Windows host metrics to an Upwatchly account over an outbound connection."
+      zh: "通过出站连接将 Linux 或 Windows 主机指标发送到 Upwatchly 账户。"
+
   - name: Netdata
     url: https://github.com/netdata/netdata
     category: monitoring
