@@ -524,6 +524,15 @@ tools:
       en: "Lightweight server monitoring with historical data, Docker stats, and alerts."
       zh: "Lightweight server monitoring with historical data, Docker stats, and alerts."
 
+  - name: Process Notify Agent
+    url: https://github.com/upWatchly/process-notify-agent
+    category: monitoring
+    language: Go
+    activity_status: active
+    description:
+      en: "Send Docker container events to Telegram and filter messages by host, image or container."
+      zh: "将 Docker 容器事件发送到 Telegram，按主机、镜像或容器标签筛选消息。"
+
   - name: Netdata
     url: https://github.com/netdata/netdata
     category: monitoring
