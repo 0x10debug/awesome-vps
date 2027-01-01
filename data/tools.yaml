@@ -192,7 +192,7 @@ tools:
     url: https://github.com/flegoff/vpsarmor
     category: init
     language: Shell
-    activity_status: maintained
+    activity_status: stagnant
     description:
       en: "Security boilerplate for Ubuntu LTS and Debian servers. KISS philosophy, 5 layers of protection."
       zh: "Security boilerplate for Ubuntu LTS and Debian servers. KISS philosophy, 5 layers of protection."

@@ -55,8 +55,8 @@ Markers are refreshed by `scripts/update-metadata.sh` (GitHub API). Run `./scrip
 ### Activity Breakdown
 
 - 🟢 **Active**: 65
-- 🟡 **Maintained**: 3
-- 🔴 **Stagnant**: 0
+- 🟡 **Maintained**: 2
+- 🔴 **Stagnant**: 1
 - ⚫ **Archived**: 1
 
 ---
@@ -119,7 +119,7 @@ Tools for the first few minutes after you get a fresh server.
 - 🟢 [vps-bootstrap](https://github.com/0x10debug/vps-bootstrap) - One-command VPS initialization and security hardening with CrowdSec, Docker, and MOTD dashboard. `Shell`
 - 🟢 [vpskit](https://github.com/mariusdjen/vpskit) - 9-step interactive VPS setup: updates, user creation, SSH hardening, firewall, Docker, Caddy. `Shell`
 - 🟢 [bento](https://github.com/felipefontoura/bento) - Turns a fresh VPS into a hardened Docker Swarm with Traefik, Portainer, and TLS in 15 minutes. `Shell`
-- 🟡 [vpsarmor](https://github.com/flegoff/vpsarmor) - Security boilerplate for Ubuntu LTS and Debian servers. KISS philosophy, 5 layers of protection. `Shell`
+- 🔴 [vpsarmor](https://github.com/flegoff/vpsarmor) - Security boilerplate for Ubuntu LTS and Debian servers. KISS philosophy, 5 layers of protection. `Shell`
 - 🟢 [linvpsliteinit](https://github.com/tonysbb/linvpsliteinit) - Lightweight VPS setup toolkit for Debian, Ubuntu, and Alpine. Init once, add components later. `Shell`
 
 After your server is initialized and hardened, deploy your applications with [compose-recipes](https://github.com/0x10debug/compose-recipes) and expose them through [network-toolkit](https://github.com/0x10debug/network-toolkit).
